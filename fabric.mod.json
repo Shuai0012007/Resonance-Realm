@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "resonance",
+  "version": "1.1.1",
+  "name": "共鸣之境 / Resonance Realm",
+  "description": "1.16.5 Fabric 模组：8 个独立注册的共鸣方块、共鸣树苗（进入维度直接发放，种在共鸣土上后用原版骨粉对准右键 → 树苗消失并收获 5 个共鸣树木头 + 20 个共鸣树树叶）、10 铁块传送门、工具武器与生物；维度不自动生成树林与自定义群系，棱堡按世界坐标网格生成，禁史莱姆。零 Mixin。",
+  "authors": [
+    "Yuanbao"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.resonance.ResonanceBlocks"
+    ]
+  },
+  "depends": {
+    "minecraft": "1.16.5",
+    "fabricloader": ">=0.11.3"
+  },
+  "recommends": {
+    "fabric": "*"
+  }
+}

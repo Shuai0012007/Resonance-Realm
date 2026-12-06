@@ -1,0 +1,14 @@
+{
+  "parent": "item/handheld",
+  "textures": {
+    "layer0": "item/flint_and_steel"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 7301
+      },
+      "model": "resonance:item/resonance_spark"
+    }
+  ]
+}
