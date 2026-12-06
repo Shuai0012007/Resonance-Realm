@@ -1,7 +1,0 @@
-{
-  "parent": "minecraft:block/cube_column",
-  "textures": {
-    "end": "resonance:block/resonance_log_top",
-    "side": "resonance:block/resonance_log_side"
-  }
-}
