@@ -1,0 +1,15 @@
+{
+  "criteria": {
+    "kill_guard": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:husk"
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "resonance:reward_shard"
+  }
+}

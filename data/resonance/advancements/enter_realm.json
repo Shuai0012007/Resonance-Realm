@@ -1,0 +1,13 @@
+{
+  "criteria": {
+    "in_realm": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "dimension": "resonance:resonance_realm"
+      }
+    }
+  },
+  "rewards": {
+    "function": "resonance:give_spark"
+  }
+}

@@ -1,0 +1,5 @@
+# 3 种友善生物，生成点同样在 24~48 格模拟距离带内、y=5 落地
+# 晶羊（青色羊毛）、灵狐（雪狐）、驮驴（已驯服带鞍，可骑可驮）
+summon minecraft:sheep ~26 5 ~8 {Tags:["res_mob","res_passive","res_sheep"],DeathLootTable:"resonance:entities/resonance_sheep",CustomName:'{"text":"共鸣晶羊","color":"aqua"}',CustomNameVisible:1b,Color:9b,Health:20.0f,Attributes:[{Name:"generic.maxHealth",Base:20.0d},{Name:"generic.movementSpeed",Base:0.25d}]}
+summon minecraft:fox ~-30 5 ~12 {Tags:["res_mob","res_passive","res_fox"],DeathLootTable:"resonance:entities/resonance_fox",CustomName:'{"text":"共鸣灵狐","color":"aqua"}',CustomNameVisible:1b,Type:"snow",Health:20.0f,Attributes:[{Name:"generic.maxHealth",Base:20.0d},{Name:"generic.movementSpeed",Base:0.35d}]}
+summon minecraft:donkey ~10 5 ~-30 {Tags:["res_mob","res_passive","res_donkey"],DeathLootTable:"resonance:entities/resonance_donkey",CustomName:'{"text":"共鸣驮驴","color":"aqua"}',CustomNameVisible:1b,Tame:1b,SaddleItem:{id:"minecraft:saddle",Count:1b},Health:30.0f,Attributes:[{Name:"generic.maxHealth",Base:30.0d},{Name:"generic.movementSpeed",Base:0.20d}]}

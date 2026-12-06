@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "XX",
+    "XX"
+  ],
+  "key": {
+    "X": {
+      "item": "resonance:resonance_planks"
+    }
+  },
+  "result": {
+    "item": "resonance:resonance_log",
+    "count": 1
+  }
+}

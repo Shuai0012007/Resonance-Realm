@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "resonance:resonance_log"
+    }
+  ],
+  "result": {
+    "item": "resonance:resonance_planks",
+    "count": 4
+  }
+}

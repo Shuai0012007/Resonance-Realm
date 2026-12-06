@@ -1,0 +1,20 @@
+{
+  "criteria": {
+    "bone_meal_on_sapling": {
+      "trigger": "minecraft:item_used_on_block",
+      "conditions": {
+        "item": {
+          "item": "minecraft:bone_meal"
+        },
+        "location": {
+          "block": {
+            "block": "resonance:resonance_sapling"
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "resonance:sapling_bonemeal"
+  }
+}
